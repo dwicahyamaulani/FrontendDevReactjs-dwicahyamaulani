@@ -7,7 +7,7 @@ Project ini dibuat sebagai bagian dari **Frontend Developer Test **.
 
 ---
 
-🎯 Features
+## Features
 - Menampilkan daftar restoran dari API
 - Halaman detail restoran
 - Rating restoran
@@ -41,6 +41,7 @@ Digunakan untuk menampilkan detail restoran, termasuk:
 - Customer reviews
 
 ## Struktur Folder
+```bash
 frontend-test/
 │
 ├── public/
@@ -67,7 +68,7 @@ frontend-test/
 ├── vite.config.js
 ├── README.md
 └── netlify.toml                    #konfigurasi deployment aplikasi React (SPA) di Netlify.
-
+```
 ## Versi yang Digunakan
 
 - **Node.js**: v24.0.2
@@ -97,5 +98,7 @@ frontend-test/
 👨‍💻 Author
 Dwi Cahya
 Frontend Developer (React)
+
 Github : https://github.com/dwicahyamaulani/FrontendDevReactjs-dwicahyamaulani.git
+
 Netlify : https://restaurants-frontendtest.netlify.app/ 
