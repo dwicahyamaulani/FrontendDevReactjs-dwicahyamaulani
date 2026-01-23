@@ -1,16 +1,101 @@
-# React + Vite
+# Restaurant Explorer (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Restaurant Explorer adalah aplikasi frontend berbasis **React.js** yang menampilkan daftar restoran menggunakan **Dicoding Restaurant API**.  
+Aplikasi ini memungkinkan pengguna melihat daftar restoran, detail restoran, serta ulasan cutomer dengan tampilan modern dan responsif.
 
-Currently, two official plugins are available:
+Project ini dibuat sebagai bagian dari **Frontend Developer Test **.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+🎯 Features
+- Menampilkan daftar restoran dari API
+- Halaman detail restoran
+- Rating restoran
+- Daftar menu makanan & minuman
+- Customer reviews
+- SPA Routing menggunakan React Router
+- Responsive UI
+- Deployed ke Netlify
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **React.js** (Frontend Library)
+- **React Router DOM** (Routing SPA)
+- **Vite** (Build Tool)
+- **JavaScript (ES6+)**
+- **CSS**
+- **Netlify** (Deployment)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## API yang Digunakan
+
+Project ini menggunakan **API terbuka** dari Dicoding:
+Base URL:  https://restaurant-api.dicoding.dev 
+
+**GET /list** -> Digunakan untuk menampilkan daftar restoran
+**GET /detail/:id**
+Digunakan untuk menampilkan detail restoran, termasuk:
+- Deskripsi
+- Alamat
+- Menu makanan & minuman
+- Customer reviews
+
+## Struktur Folder
+frontend-test/
+│
+├── public/
+│
+├── src/
+│   ├── components/ 
+│   │   ├── Filterbar.jsx
+│   │   ├── RestaurantCard.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   └── Detail.jsx
+│   │
+│   ├── services/
+│   │   └── api.js                  #logic komunikasi dengan API eksternal.
+│   │
+│   ├── App.jsx
+│   └── main.jsx 
+│   ├── index.css
+│   └── main.jsx
+|
+├── index.html
+├── package.json
+├── vite.config.js
+├── README.md
+└── netlify.toml                    #konfigurasi deployment aplikasi React (SPA) di Netlify.
+
+## Versi yang Digunakan
+
+- **Node.js**: v24.0.2
+- **React**: ^18.3.1
+- **React Router DOM**: ^6.30.3
+- **Vite**: ^7.2.4
+
+## Development Process
+1. Inisialisasi Project
+   Menggunakan React + Vite
+2. Menjalankan Projek Lokal
+3. Integrasi REST API
+4. Pembuatan Halaman 
+   Home Page
+   - Menampilkan list restoran
+   - Menggunakan component RestaurantCard
+   - Data diambil dari API /list
+   
+   Detail Page
+   - Menampilkan detail restoran
+   - Data diambil dari API /detail/:id
+   - Menampilkan menu & customer reviews
+5. Build untuk Production
+6. Push Github
+7. Deployment ke netlify.app
+
+👨‍💻 Author
+Dwi Cahya
+Frontend Developer (React)
+Github : https://github.com/dwicahyamaulani/FrontendDevReactjs-dwicahyamaulani.git
+Netlify : https://restaurants-frontendtest.netlify.app/ 
